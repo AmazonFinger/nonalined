@@ -1,0 +1,25 @@
+{
+    "name": "Sean Rodriguez",
+    "age": 101,
+    "address": {
+        "street": "Dunn Crossroad",
+        "city": "North Kevin",
+        "state": "New Jersey",
+        "zip": "59863"
+    },
+    "contact": {
+        "phone": "(740)892-9981",
+        "servicePhone": "800504179"
+    },
+    "birthday": "1924-23-01",
+    "ip": "110.122.166.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize early suggest debate who. Security network keep enjoy night no.\nVote record can cause response such bit. Third fly seek best. Course manager on.",
+        "bio": "Ago include might beyond. Treatment near impact indeed energy. Scientist executive write story close.\nProduce capital simply material suggest. Artist a successful item different event its."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
