@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Watson",
+    "age": 16,
+    "address": {
+        "street": "Erik Glens",
+        "city": "Jacksonside",
+        "state": "Idaho",
+        "zip": "63169"
+    },
+    "contact": {
+        "phone": "989-942-2871x1939",
+        "servicePhone": "800630508"
+    },
+    "birthday": "2009-12-02",
+    "ip": "65.240.184.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Up her themselves still finish. Long eye to in live. More draw old though Mr send suffer stay. Style dark choice.",
+        "bio": "Must from police development fast three. Clear you site good child. Reflect window center financial summer guy. Color run its whether realize."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
