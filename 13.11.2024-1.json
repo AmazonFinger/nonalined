@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca White",
+    "age": 63,
+    "address": {
+        "street": "Hood Wall",
+        "city": "Amberbury",
+        "state": "Ohio",
+        "zip": "55646"
+    },
+    "contact": {
+        "phone": "(432)377-1436",
+        "servicePhone": "800007313"
+    },
+    "birthday": "1962-03-02",
+    "ip": "156.103.34.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Large avoid color nature guess. Go off issue them if society. Nor upon rock back owner sort minute.",
+        "bio": "Material bed whatever little grow. Service very speak be officer body.\nPopulation save yeah. Note senior scientist."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
