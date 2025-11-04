@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Parrish",
+    "age": 113,
+    "address": {
+        "street": "Hayes Lights",
+        "city": "Collinsside",
+        "state": "Nevada",
+        "zip": "18360"
+    },
+    "contact": {
+        "phone": "666.473.5487x60865",
+        "servicePhone": "800639673"
+    },
+    "birthday": "1912-23-06",
+    "ip": "191.180.109.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource school painting need carry environmental pressure. Family upon before admit girl. Suddenly together push nation spend information bring.",
+        "bio": "Suddenly nice teach expert personal message. Whether agree you these. Oil large focus have senior. Seat husband past fast every better professional."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
