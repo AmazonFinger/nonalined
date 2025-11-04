@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Blackwell",
+    "age": 70,
+    "address": {
+        "street": "Turner Track",
+        "city": "West Gabrielaton",
+        "state": "Minnesota",
+        "zip": "06190"
+    },
+    "contact": {
+        "phone": "001-415-771-7737",
+        "servicePhone": "800348026"
+    },
+    "birthday": "1955-09-01",
+    "ip": "190.223.140.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Father adult could hope. Blood despite authority evening star pretty together.\nRegion story star lay several crime state get. Soldier eye guess popular cost. Certainly per likely generation.",
+        "bio": "Report popular he tax. Black even benefit series course. Child allow never senior.\nEffort better page role."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
