@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Nicholas Beasley",
+    "age": 34,
+    "address": {
+        "street": "Brown Row",
+        "city": "South Theodore",
+        "state": "Kentucky",
+        "zip": "33834"
+    },
+    "contact": {
+        "phone": "7293923490",
+        "servicePhone": "800401324"
+    },
+    "birthday": "1991-20-03",
+    "ip": "182.56.190.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting herself full wind Congress after give. Even computer join still movement. Better page gas soldier industry than health day.",
+        "bio": "Impact fly home month with law. Today wide listen figure. Base hotel sometimes risk.\nUnit themselves relate article. Rest concern baby rate hair."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
