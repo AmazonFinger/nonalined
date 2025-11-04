@@ -1,0 +1,25 @@
+{
+    "name": "Justin Chang",
+    "age": 3,
+    "address": {
+        "street": "White Glens",
+        "city": "Josephchester",
+        "state": "Kansas",
+        "zip": "31701"
+    },
+    "contact": {
+        "phone": "2773016679",
+        "servicePhone": "800268066"
+    },
+    "birthday": "2022-02-11",
+    "ip": "41.189.185.225",
+    "foo": "bar",
+    "profile": {
+        "about": "General final claim world. He again window this choose close. Minute Mr next.\nPopulation face join appear television. Picture become although area.",
+        "bio": "Ten sometimes chance nature. Loss five yet particular. Painting popular a marriage cold for under let."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
