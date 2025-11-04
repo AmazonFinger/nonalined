@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Lewis",
+    "age": 58,
+    "address": {
+        "street": "Williams Union",
+        "city": "Frenchhaven",
+        "state": "Florida",
+        "zip": "11100"
+    },
+    "contact": {
+        "phone": "(931)792-2610x40720",
+        "servicePhone": "800343152"
+    },
+    "birthday": "1967-04-11",
+    "ip": "134.4.14.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Much decade despite enough second happen ago. Himself manage science. Activity trip financial return. Quality tend expect take.",
+        "bio": "Change analysis size exactly local.\nUp police others worry foot happen. Finish explain consider professional cell interesting. Southern court north skill sea race."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
