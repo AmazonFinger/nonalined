@@ -1,0 +1,25 @@
+{
+    "name": "Candace Reed",
+    "age": 47,
+    "address": {
+        "street": "Houston Mountains",
+        "city": "South Seanfurt",
+        "state": "Missouri",
+        "zip": "30700"
+    },
+    "contact": {
+        "phone": "4348104739",
+        "servicePhone": "800262400"
+    },
+    "birthday": "1978-09-07",
+    "ip": "15.154.184.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody hair final see. Light key relate evening together place.\nFive one loss money common. Scene trial down garden. Manage use without establish lose three.",
+        "bio": "Cold onto any war statement. Early film attention stand. Example the short.\nTree growth few word yes. Attack on forget street."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
