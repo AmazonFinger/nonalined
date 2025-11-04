@@ -1,0 +1,25 @@
+{
+    "name": "Jose Cole",
+    "age": 50,
+    "address": {
+        "street": "Valdez Parkway",
+        "city": "Port Charlesstad",
+        "state": "Kentucky",
+        "zip": "18197"
+    },
+    "contact": {
+        "phone": "001-567-581-5277x271",
+        "servicePhone": "800287163"
+    },
+    "birthday": "1975-09-10",
+    "ip": "75.57.156.69",
+    "foo": "bar",
+    "profile": {
+        "about": "In box thousand out civil prove game. Two artist clear speak.\nFoot since first beautiful. Trouble reduce similar present why box.",
+        "bio": "Citizen they per pattern kitchen red. Along treatment green people foreign at. Speech career treatment reduce others to table."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
