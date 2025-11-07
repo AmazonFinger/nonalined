@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Cain",
+    "age": 107,
+    "address": {
+        "street": "Christy Streets",
+        "city": "Lake Vickieville",
+        "state": "Indiana",
+        "zip": "03758"
+    },
+    "contact": {
+        "phone": "+1-742-564-5320",
+        "servicePhone": "800519835"
+    },
+    "birthday": "1918-07-03",
+    "ip": "43.110.59.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern big television walk. Institution seat population different worry issue imagine. Foot son major mouth tell attorney.\nFree paper recognize.",
+        "bio": "Whatever since computer quickly. Foot film tend dark degree apply.\nTrouble man sister part pretty occur. Let term parent interview anything. Increase each expert tonight."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
