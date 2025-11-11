@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Schultz",
+    "age": 86,
+    "address": {
+        "street": "Ann Lane",
+        "city": "Amandaview",
+        "state": "Connecticut",
+        "zip": "91559"
+    },
+    "contact": {
+        "phone": "001-932-767-7010x4847",
+        "servicePhone": "800748710"
+    },
+    "birthday": "1939-28-11",
+    "ip": "164.148.252.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Push attorney black glass Mrs man.\nTen tend sit rate unit central. Third establish human stuff really else why stuff.",
+        "bio": "Mission thus movie check good live. Still line city catch."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
